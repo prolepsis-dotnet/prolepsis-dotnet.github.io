@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prolepsis: unofficial community builds of Entity Framework Core</title>
+<meta name="description" content="Prolepsis publishes unofficial community builds of Entity Framework Core and related packages for .NET. Not supported by Microsoft.">
+<style>
+  :root { color-scheme: light dark; --fg:#1b1f23; --muted:#59636e; --bg:#ffffff; --rule:#d1d9e0; --accent:#0b57d0; --note:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --muted:#9198a1; --bg:#0d1117; --rule:#30363d; --accent:#6ea8fe; --note:#151b23; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:44rem; margin:0 auto; padding:3rem 1.25rem 4rem; }
+  h1 { font-size:2rem; margin:0 0 .25rem; letter-spacing:-.02em; }
+  h2 { font-size:1.15rem; margin:2.25rem 0 .5rem; }
+  p { margin:.6rem 0; }
+  .lede { color:var(--muted); font-size:1.1rem; margin-top:0; }
+  .note { background:var(--note); border:1px solid var(--rule); border-radius:6px; padding:.75rem 1rem; margin:1.5rem 0; }
+  a { color:var(--accent); }
+  code { font:.9em ui-monospace, SFMono-Regular, Consolas, monospace; background:var(--note); padding:.1em .3em; border-radius:4px; }
+  table { border-collapse:collapse; width:100%; margin:.75rem 0; }
+  th, td { text-align:left; padding:.45rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top; }
+  th { font-weight:600; }
+  footer { margin-top:3rem; color:var(--muted); font-size:.9rem; border-top:1px solid var(--rule); padding-top:1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Prolepsis</h1>
+  <p class="lede">Unofficial community builds of Entity Framework Core and related packages for .NET.</p>
+
+  <div class="note">
+    <strong>Unofficial.</strong> Prolepsis is a community project. It is not affiliated with, endorsed by, or supported by Microsoft or
+    MongoDB. Please do not report problems with these packages to those companies.
+  </div>
+
+  <h2>What this is</h2>
+  <p>
+    Prolepsis rebuilds open-source .NET data packages from their public source and publishes them to NuGet with a
+    <code>Prolepsis.</code> prefix, so that changes not yet available in the official packages can be used and tested.
+    This is early work; nothing has been published yet.
+  </p>
+
+  <h2>Drop-in, not side-by-side</h2>
+  <p>
+    The packages keep the upstream assembly names and namespaces. Only the NuGet package ID changes, for example
+    <code>Microsoft.EntityFrameworkCore</code> becomes <code>Prolepsis.Microsoft.EntityFrameworkCore</code>. That makes them a
+    replacement for the official packages: reference one or the other, never both. Other packages that depend on the official
+    ones need to be built for Prolepsis as well, or they will pull the official ones back in.
+  </p>
+
+  <h2>Planned first packages</h2>
+  <p>Built from the EF Core 11.0 line.</p>
+  <table>
+    <thead><tr><th>Package</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td><code>Prolepsis.Microsoft.EntityFrameworkCore</code></td><td>Not yet published</td></tr>
+      <tr><td><code>Prolepsis.Microsoft.EntityFrameworkCore.Abstractions</code></td><td>Not yet published</td></tr>
+      <tr><td><code>Prolepsis.Microsoft.EntityFrameworkCore.Analyzers</code></td><td>Not yet published</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Source and licence</h2>
+  <p>
+    The code is a fork of <a href="https://github.com/dotnet/efcore">dotnet/efcore</a>, kept at
+    <a href="https://github.com/prolepsis-dotnet/efcore">prolepsis-dotnet/efcore</a>, and remains under its original MIT licence
+    and copyright notices.
+  </p>
+
+  <footer>Prolepsis is a community project and is not a Microsoft product.</footer>
+</main>
+</body>
+</html>
