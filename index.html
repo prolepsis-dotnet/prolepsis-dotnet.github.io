@@ -35,15 +35,15 @@
 
   <h2>What this is</h2>
   <p>
-    Prolepsis rebuilds open-source .NET data packages from their public source and publishes them to NuGet with a
-    <code>Prolepsis.</code> prefix, so that changes not yet available in the official packages can be used and tested.
+    Prolepsis rebuilds open-source .NET data packages from their public source and publishes them to NuGet under
+    <code>Prolepsis.</code> package IDs, so that changes not yet available in the official packages can be used and tested.
     This is early work; nothing has been published yet.
   </p>
 
   <h2>Drop-in, not side-by-side</h2>
   <p>
     The packages keep the upstream assembly names and namespaces. Only the NuGet package ID changes, for example
-    <code>Microsoft.EntityFrameworkCore</code> becomes <code>Prolepsis.Microsoft.EntityFrameworkCore</code>. That makes them a
+    <code>Microsoft.EntityFrameworkCore</code> becomes <code>Prolepsis.EntityFrameworkCore</code>. That makes them a
     replacement for the official packages: reference one or the other, never both. Other packages that depend on the official
     ones need to be built for Prolepsis as well, or they will pull the official ones back in.
   </p>
@@ -53,9 +53,9 @@
   <table>
     <thead><tr><th>Package</th><th>Status</th></tr></thead>
     <tbody>
-      <tr><td><code>Prolepsis.Microsoft.EntityFrameworkCore</code></td><td>Not yet published</td></tr>
-      <tr><td><code>Prolepsis.Microsoft.EntityFrameworkCore.Abstractions</code></td><td>Not yet published</td></tr>
-      <tr><td><code>Prolepsis.Microsoft.EntityFrameworkCore.Analyzers</code></td><td>Not yet published</td></tr>
+      <tr><td><code>Prolepsis.EntityFrameworkCore</code></td><td>Not yet published</td></tr>
+      <tr><td><code>Prolepsis.EntityFrameworkCore.Abstractions</code></td><td>Not yet published</td></tr>
+      <tr><td><code>Prolepsis.EntityFrameworkCore.Analyzers</code></td><td>Not yet published</td></tr>
     </tbody>
   </table>
 
